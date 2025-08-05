@@ -1,9 +1,11 @@
-# Pydantic PyCharm Plugin
+# Pydantic PyCharm Plugin - PyCharm 2025.2+ Fork
 [![Build](https://github.com/koxudaxi/pydantic-pycharm-plugin/actions/workflows/build.yml/badge.svg)](https://github.com/koxudaxi/pydantic-pycharm-plugin/actions/workflows/build.yml)
 [![](https://img.shields.io/jetbrains/plugin/v/12861)](https://plugins.jetbrains.com/plugin/12861-pydantic)
 ![JetBrains IntelliJ plugins](https://img.shields.io/jetbrains/plugin/d/12861-pydantic)
 ![JetBrains IntelliJ Plugins](https://img.shields.io/jetbrains/plugin/r/rating/12861-pydantic)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+> **Fork Notice**: This is a community fork of the original [Pydantic PyCharm Plugin](https://github.com/koxudaxi/pydantic-pycharm-plugin) with PyCharm 2025.2+ compatibility. The max version constraint has been removed and API compatibility issues have been fixed to support PyCharm 2025.2 and future versions.
 
 [A JetBrains PyCharm plugin](https://plugins.jetbrains.com/plugin/12861-pydantic) for [`pydantic`](https://github.com/samuelcolvin/pydantic).
 
